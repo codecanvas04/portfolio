@@ -222,6 +222,97 @@ const PROJECTS = {
 
     demo:
       "https://codecanvas04.github.io/calculator/calci.html"
+  },
+
+
+  /* ========================================================
+     DIGIT RECOGNIZER
+     ======================================================== */
+
+  "digit-recognizer": {
+
+    title: "Digit recognizer",
+
+    punch:
+      "Draw a digit and watch a from-scratch neural network guess it.",
+
+    description:
+      "Digit recognizer was my way of opening up the black box. I built a neural network from scratch to classify handwritten digits from 0 to 9 using the MNIST dataset, writing the forward propagation, backpropagation and gradient descent myself. Then I gave it a web page where you can draw a digit and see what the network thinks it is, along with how confident it is. Building it helped me understand what actually happens when a model learns: how inputs move through the layers, how the error travels back and how the weights change bit by bit.",
+
+    highlights: [
+
+      "Built a neural network from scratch using NumPy",
+
+      "Implemented forward propagation, backpropagation and gradient descent",
+
+      "Trained the network on handwritten digits from the MNIST dataset",
+
+      "Prepared drawings from the canvas to match the 28 × 28 MNIST format",
+
+      "Connected the trained model to a web page through a Flask backend"
+
+    ],
+
+    tech: [
+      "Neural Networks",
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Flask",
+      "JavaScript"
+    ],
+
+    repo:
+      "https://github.com/codecanvas04/digit-recognizer",
+
+    demo:
+      "https://codecanvas04.github.io/digit-recognizer/frontend/"
+  },
+
+
+  /* ========================================================
+     FRAUDSHIELD
+     ======================================================== */
+
+  "fraud-detection": {
+
+    title: "FraudShield",
+
+    punch:
+      "Spotting the rare fraud hiding in 284K transactions.",
+
+    description:
+      "FraudShield is a credit card fraud detection system built on 284K transactions, where only a tiny fraction are actually fraud. I used XGBoost to learn from labelled transactions and a PyTorch autoencoder, trained only on legitimate ones, to flag anything unusual. A score alone doesn't say much, so SHAP explanations show which features pushed it up or down, and an adjustable decision threshold lets you trade missed fraud against false alarms. It taught me why accuracy can be misleading on imbalanced data and why a model's decision should be explainable.",
+
+    highlights: [
+
+      "Worked with a highly imbalanced dataset of 284K transactions",
+
+      "Trained an XGBoost classifier and evaluated it using PR-AUC",
+
+      "Built a PyTorch autoencoder for anomaly detection",
+
+      "Added SHAP explanations for individual predictions",
+
+      "Served the models through a FastAPI backend with an adjustable decision threshold"
+
+    ],
+
+    tech: [
+      "Python",
+      "XGBoost",
+      "PyTorch",
+      "scikit-learn",
+      "SHAP",
+      "FastAPI",
+      "JavaScript"
+    ],
+
+    repo:
+      "https://github.com/codecanvas04/fraud-detection",
+
+    demo:
+      "https://codecanvas04.github.io/fraud-detection/"
   }
 
 };
